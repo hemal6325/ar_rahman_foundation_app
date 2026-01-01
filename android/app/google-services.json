@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "346718667738",
+    "project_id": "ar-rahman-foundation",
+    "storage_bucket": "ar-rahman-foundation.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:346718667738:android:bfcc24d7f2153c42a7f6e3",
+        "android_client_info": {
+          "package_name": "com.arrahman.ar_rahman_foundation"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8O2uPgDIzqC6jQbT_mzpVaSYd-puFWt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,58 @@
+Project Name: AR Rahman Foundation Management System
+Tech Stack: Flutter (App & Web) + Firebase (Free Database). Users: 1. Admin (Committee) | 2. Cashier (Manager).
+
+Final Features List & Workflow
+1. Secure Login System (নিরাপত্তা)
+Kaj: App open korle login screen ashbe.
+
+Details: Admin o Cashier-er alada ID/Password thakbe. Login korar por app bujhte parbe ke dhukse abong sei onujayi feature dekhabe.
+
+2. Smart Dashboard (ড্যাশবোর্ড)
+Admin View: Total Fund (Bank + Cash + Investment), Total Loan Market-e koto pore ase, Current Profit status.
+
+Cashier View: Today’s Collection, Red Alert/Due List (jara ekhono mashik taka dey nai).
+
+3. Member Management & Joining Fee (সদস্য ও ভর্তি)
+Kaj: Notun member add kora o purono member edit kora.
+
+New Feature (Joining Fee): Notun member add korar somoy ekta "Joining Fee" box thakbe.
+
+Default: 500 Taka (Auto lekha thakbe).
+
+Discount/Free: Committee chaile Cashier ekhane amount komiye 200 ba 0 (Free) kore dite parbe.
+
+Ei taka ta direct 'Income' hisebe main fund-e jog hobe.
+
+4. Deposit & Auto-Fine System (সঞ্চয় ও জরিমানা)
+Kaj: Member-der monthly 1000-10000 taka joma neya.
+
+Logic: Cashier taka entry deyar somoy App date check korbe:
+
+Current date 20-er beshi hole = 10 Taka Fine.
+
+Last month due thakle = 20 Taka Fine.
+
+2 mash due thakle = 100 Taka Fine.
+
+System auto fine add korbe, cashier manual hisab korar dorkar nai.
+
+5. Expense Manager (খরচ ব্যবস্থাপনা)
+Kaj: Shokol khoroch entry deya. Eita 2 vage thakbe:
+
+Project Expense: Jemon Rickshaw repair/Battery. (Eita Profit theke bad jabe).
+
+Operational Expense: Office rent/Cha-nasta. (Eita Main fund/Bibidh theke bad jabe).
+
+6. Interest-Free Loan (ঋণ)
+Apply: Member loan chaile Cashier request entry dibe.
+
+Approval: Admin dashboard-e request jabe. Admin 'Approve' korle Taka member-er kase jabe.
+
+Repayment: Monthly kisti joma dile loan komte thakbe.
+
+7. Project & Profit Distribution (বিনিয়োগ ও লভ্যাংশ)
+Weekly Income: Rickshaw ba onno project theke je saptahik ay ashe, ta entry deya.
+
+Yearly Profit Share: Bochor sheshe 'Option B' onujayi (Deposit ratio) system auto calculate korbe ke koto taka profit pabe.
+
+Amar side theke sob ready. Jodi tumi ei list-e satisfied thako, tahole "Start" likho. Amra Step 1: Project Setup & Database diye kaj shuru korbo.
